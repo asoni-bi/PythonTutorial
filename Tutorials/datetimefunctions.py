@@ -1,0 +1,27 @@
+from datetime import datetime
+
+birthday = datetime(1987, 11, 29, 4, 28, 6)
+print(birthday.year)
+print(birthday.day)
+print(birthday.month)
+print(birthday.hour)
+print(birthday.minute)
+print(birthday.second)
+print(birthday.weekday())
+print(datetime.now())
+print()
+print(datetime.now())
+print(datetime.now() - datetime(1987, 11, 29, 4, 28, 6))
+
+parsed_date1 = datetime.strptime('Apr 27, 2016', '%b %d, %Y')
+parsed_date2 = datetime.strptime('Apr 27, 16', '%b %d, %y')
+print("*********************************************************************************")
+print(parsed_date1)
+print(parsed_date1.month)
+
+print(parsed_date2)
+print("-----------------------------------------------------------------------------------------")
+parsed_date3 = datetime.strftime(datetime.now(), '%b %d, %Y')
+print(parsed_date3)
+parsed_date4 = datetime.strftime(datetime(2016, 4, 27), '%b %d, %Y')
+print(parsed_date4)
